@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">News</string>
+    <string name="news_feed_title">News</string>
+    <string name="last_updated">Updated %1$s</string>
+    <string name="empty_news">No news found. Pull down to refresh.</string>
+    <string name="section_technology">Technology</string>
+    <string name="section_business">Business</string>
+    <string name="section_sport">Sport</string>
+    <string name="section_world">World</string>
+    <string name="section_culture">Culture</string>
+</resources>
