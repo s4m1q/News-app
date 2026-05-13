@@ -10,9 +10,6 @@
 - Карточки статей с изображением, заголовком, источником, датой и кратким описанием
 - Поддержка Chrome Custom Tabs для открытия полных статей
 - In-memory caching для уже открытых разделов
-- Видимый горизонтальный scrollbar для фильтров разделов
-- Видимый вертикальный scrollbar для новостной ленты
-- Кастомная иконка запуска и название приложения
 
 ## Tech Stack
 
@@ -27,7 +24,6 @@
 - Gson
 - Glide
 - Coroutines
-- The Guardian Content API
 
 ## Настройка API Token
 
@@ -51,7 +47,6 @@ buildConfigField("String", "GUARDIAN_API_KEY", "\"токен\"")
 buildConfigField("String", "GUARDIAN_API_KEY", "\"YOUR_API_KEY_HERE\"")
 ```
 
-Не коммитьте настоящий API key в публичный репозиторий.
 
 ## API
 
@@ -99,13 +94,6 @@ app/src/main/java/com/example/news_app/
     ├── NewsUiState.kt
     └── NewsViewModel.kt
 ```
-
-## Как запустить
-
-1. Откройте проект в Android Studio.
-2. Добавьте свой Guardian API key в `app/build.gradle.kts`.
-3. Дождитесь завершения Gradle sync.
-4. Запустите приложение на эмуляторе или физическом Android-устройстве.
 
 ## Архитектура
 
