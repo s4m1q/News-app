@@ -15,7 +15,7 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
-        buildConfigField("String", "GUARDIAN_API_KEY", "\"8e714f15-0bf4-4845-945b-a9e320c67065\"")
+        buildConfigField("String", "GUARDIAN_API_KEY", "\"токен\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
