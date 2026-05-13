@@ -1,20 +1,20 @@
 # News
 
-News is an Android news application created by Samir Sibatullin, a student at HSE University, as a final project for the Android Development course.
+News — это Android-приложение с новостями, созданное Самиром Сибатуллиным, студентом HSE University, в качестве итогового проекта по курсу Android Development.
 
-The app loads news from The Guardian Content API and displays them in a clean, scrollable feed with images, publication dates, short descriptions, and links to full articles.
+Приложение загружает новости из The Guardian Content API и отображает их в чистой прокручиваемой ленте с изображениями, датами публикации, краткими описаниями и ссылками на полные статьи.
 
-## Features
+## Возможности
 
-- News feed powered by The Guardian Content API
-- Sections: Technology, Business, Sport, World, Culture
-- Pull-to-refresh for the selected section
-- Article cards with image, title, source, date, and short description
-- Chrome Custom Tabs support for opening full articles
-- In-memory caching for already opened sections
-- Visible horizontal scrollbar for section filters
-- Visible vertical scrollbar for the news feed
-- Custom launcher icon and app name
+- Новостная лента на основе The Guardian Content API
+- Разделы: Technology, Business, Sport, World, Culture
+- Pull-to-refresh для выбранного раздела
+- Карточки статей с изображением, заголовком, источником, датой и кратким описанием
+- Поддержка Chrome Custom Tabs для открытия полных статей
+- In-memory caching для уже открытых разделов
+- Видимый горизонтальный scrollbar для фильтров разделов
+- Видимый вертикальный scrollbar для новостной ленты
+- Кастомная иконка запуска и название приложения
 
 ## Tech Stack
 
@@ -31,33 +31,33 @@ The app loads news from The Guardian Content API and displays them in a clean, s
 - Coroutines
 - The Guardian Content API
 
-## API Token Setup
+## Настройка API Token
 
-The real Guardian API token is not stored in the public repository.
+Настоящий Guardian API token не хранится в публичном репозитории.
 
-Before running the app, open this file:
+Перед запуском приложения откройте этот файл:
 
 ```text
 app/build.gradle.kts
 ```
 
-Find this line:
+Найдите эту строку:
 
 ```kotlin
 buildConfigField("String", "GUARDIAN_API_KEY", "\"токен\"")
 ```
 
-Replace `токен` with your own The Guardian Content API key:
+Замените `токен` на свой собственный ключ The Guardian Content API:
 
 ```kotlin
 buildConfigField("String", "GUARDIAN_API_KEY", "\"YOUR_API_KEY_HERE\"")
 ```
 
-Do not commit your real API key to a public repository.
+Не коммитьте настоящий API key в публичный репозиторий.
 
 ## API
 
-The application uses The Guardian Content API.
+Приложение использует The Guardian Content API.
 
 Base URL:
 
@@ -65,13 +65,13 @@ Base URL:
 https://content.guardianapis.com/
 ```
 
-Main endpoint:
+Основной endpoint:
 
 ```text
 /search
 ```
 
-Request parameters:
+Параметры запроса:
 
 ```text
 section=technology | business | sport | world | culture
@@ -80,7 +80,7 @@ order-by=newest
 page-size=20
 ```
 
-## Project Structure
+## Структура проекта
 
 ```text
 app/src/main/java/com/example/news_app/
@@ -102,25 +102,25 @@ app/src/main/java/com/example/news_app/
     └── NewsViewModel.kt
 ```
 
-## How To Run
+## Как запустить
 
-1. Open the project in Android Studio.
-2. Add your Guardian API key in `app/build.gradle.kts`.
-3. Wait for Gradle sync to finish.
-4. Run the app on an emulator or a physical Android device.
+1. Откройте проект в Android Studio.
+2. Добавьте свой Guardian API key в `app/build.gradle.kts`.
+3. Дождитесь завершения Gradle sync.
+4. Запустите приложение на эмуляторе или физическом Android-устройстве.
 
-## Architecture
+## Архитектура
 
-The application follows the MVVM pattern:
+Приложение следует паттерну MVVM:
 
-- Model: news data classes and API response models
-- Repository: receives news from the API and maps JSON data into app models
-- ViewModel: stores UI state, selected section, loading status, errors, and cached section data
-- View: displays the feed, section filters, loading state, and article cards
+- Model: data classes новостей и модели API response
+- Repository: получает новости из API и преобразует JSON data в модели приложения
+- ViewModel: хранит UI state, выбранный раздел, loading status, errors и cached section data
+- View: отображает ленту, фильтры разделов, loading state и карточки статей
 
-## Validation
+## Проверка
 
-The project can be checked with:
+Проект можно проверить с помощью:
 
 ```text
 ./gradlew assembleDebug
@@ -128,7 +128,7 @@ The project can be checked with:
 ./gradlew lintDebug
 ```
 
-## Author
+## Автор
 
 Samir Sibatullin  
 HSE University
